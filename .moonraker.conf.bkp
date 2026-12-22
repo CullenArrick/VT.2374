@@ -33,13 +33,11 @@ enable_object_processing = True
 channel = dev
 refresh_interval = 168
 
-[update_manager mainsail]
-path = /home/pi/mainsail
-repo = mainsail-crew/mainsail
-channel = stable
+[update_manager 0xui]
 type = web
-persistent_files = 
-	config.json
+channel = stable
+repo = infrarotlaser/0xui
+path = ~/mainsail
 
 [update_manager mainsail-config]
 managed_services = klipper
@@ -115,4 +113,20 @@ origin = https://github.com/PEEKYPAUL/moongate.git
 primary_branch = master
 managed_services = moonraker
 install_script = klipper-plugin/update.sh
+
+[update_manager accel_homing]
+type = git_repo
+channel = dev
+path = /home/pi/accel_homing
+origin = https://github.com/FrankRamm/accel_homing.git
+primary_branch = main
+is_system_service = False
+managed_services = klipper
+
+[update_manager aldis]
+type = executable
+channel = stable
+repo = mjonuschat/aldis
+path = ~/aldis
+managed_services = aldis
 

@@ -1,0 +1,12 @@
+{
+  "config": "/home/pi/printer_data/config/printer.cfg",
+  "pid": 2396,
+  "previous_pid": 902,
+  "repo": "/home/pi/klipper",
+  "restart_attempted": true,
+  "service": "klipper.service",
+  "start_time": "301530",
+  "status": "restarted",
+  "updated_utc": "2026-12-17T17:34:51.982449+00:00",
+  "version": 1
+}

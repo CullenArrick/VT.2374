@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "status": "restarted",
+  "service": "moonraker.service",
+  "config": "/home/pi/printer_data/config/moonraker.conf",
+  "instance": "8ea8cc609e52a62d",
+  "registration_sha256": "d44476dded0cce1e95dac6fe78fd57a8c3a6460395cb29ee8cf2df24fe5f7c0c",
+  "process": {
+    "pid": 2382,
+    "start_time": "301492",
+    "service": "moonraker.service",
+    "service_scope": "system"
+  }
+}
